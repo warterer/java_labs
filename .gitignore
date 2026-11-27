@@ -9,3 +9,6 @@ out/
 # OS
 .DS_Store
 Thumbs.db
+
+decrypted.txt
+encrypted.txt
